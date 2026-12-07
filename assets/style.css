@@ -1,0 +1,143 @@
+/* MAIN BACKGROUND */
+.stApp {
+    background: #0b1020;
+    color: #f1f5f9;
+}
+
+/* SIDEBAR */
+[data-testid="stSidebar"] {
+    background: #111827;
+    border-right: 1px solid #263247;
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+    color: #f8fafc !important;
+}
+
+/* HERO */
+.hero-label {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: rgba(139, 92, 246, 0.13);
+    color: #a78bfa;
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 18px;
+}
+
+.hero-description {
+    color: #94a3b8;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 720px;
+}
+
+/* FEATURE CARDS */
+.feature-card {
+    background: #151e30;
+    border: 1px solid #27354b;
+    border-radius: 14px;
+    padding: 24px;
+    min-height: 185px;
+}
+
+.feature-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.feature-card p {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* BUTTONS */
+.stButton > button {
+    background: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 12px;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background: #6d28d9;
+    color: white;
+    border: 1px solid #a78bfa;
+}
+
+/* DIVIDER */
+hr {
+    border-color: #263247;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 2;
+    padding: 20px;
+}
+
+
+/* METRIC CARDS */
+[data-testid="stMetric"] {
+    background: #151e30;
+    border: 1px solid #27354b;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #94a3b8;
+}
+
+/* INPUT FIELDS */
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div[data-baseweb="select"] {
+    background-color: #151e30;
+    border-radius: 8px;
+}
+
+/* FORM CONTAINERS */
+[data-testid="stForm"] {
+    background: #111827;
+    border: 1px solid #27354b;
+    padding: 22px;
+    border-radius: 14px;
+}
+
+/* TABS */
+.stTabs [data-baseweb="tab"] {
+    color: #cbd5e1;
+}
+
+/* DATAFRAMES */
+[data-testid="stDataFrame"] {
+    border: 1px solid #27354b;
+    border-radius: 10px;
+}
+
+/* ALERTS */
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* RESPONSIVE SPACING */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
